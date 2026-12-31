@@ -2,19 +2,51 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "redirects": [
+  "rewrites": [
     {
       "source": "/event",
-      "destination": "https://beyond.bigbets.ai/",
-      "permanent": false
+      "destination": "https://bigbets-beyond.vercel.app/"
     },
     {
-      "source": "/event/admin",
-      "destination": "https://beyond.bigbets.ai/admin",
-      "permanent": false
-    }
-  ],
-  "rewrites": [
+      "source": "/event/:path*",
+      "destination": "https://bigbets-beyond.vercel.app/:path*"
+    },
+    {
+      "source": "/event-assets/:path*",
+      "destination": "https://bigbets-beyond.vercel.app/event-assets/:path*"
+    },
+    {
+      "source": "/venue/:path*",
+      "destination": "https://bigbets-beyond.vercel.app/venue/:path*"
+    },
+    {
+      "source": "/flags/:path*",
+      "destination": "https://bigbets-beyond.vercel.app/flags/:path*"
+    },
+    {
+      "source": "/favicon.png",
+      "destination": "https://bigbets-beyond.vercel.app/favicon.png"
+    },
+    {
+      "source": "/abtalks-logo.png",
+      "destination": "https://bigbets-beyond.vercel.app/abtalks-logo.png"
+    },
+    {
+      "source": "/logo-mark.webp",
+      "destination": "https://bigbets-beyond.vercel.app/logo-mark.webp"
+    },
+    {
+      "source": "/logo-footer.webp",
+      "destination": "https://bigbets-beyond.vercel.app/logo-footer.webp"
+    },
+    {
+      "source": "/main-stage-auditorium.webp",
+      "destination": "https://bigbets-beyond.vercel.app/main-stage-auditorium.webp"
+    },
+    {
+      "source": "/main-stage-auditorium-900.webp",
+      "destination": "https://bigbets-beyond.vercel.app/main-stage-auditorium-900.webp"
+    },
     {
       "source": "/terms",
       "destination": "/terms/index.html"
